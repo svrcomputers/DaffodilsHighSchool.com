@@ -79,6 +79,8 @@
     .nav-menu a::after { content: ''; position: absolute; bottom: -6px; left: 0; width: 0%; height: 2px; background: var(--gold); transition: 0.3s; }
     .nav-menu a:hover::after { width: 100%; }
     .nav-menu a:hover { color: var(--gold); transform: translateY(-2px); }
+    .online-exam-nav { display: inline-flex; align-items: center; justify-content: center; gap: 0.55rem; white-space: nowrap; background: #f5b342; color: #1e3a8a; padding: 0.75rem 1.15rem; border-radius: 999px; font-weight: 700; font-size: 1rem; border: 2px solid #f5b342; box-shadow: 0 5px 14px rgba(245,180,66,0.28); transition: var(--transition); }
+    .online-exam-nav:hover { background: #1e3a8a; color: #ffffff; border-color: #1e3a8a; transform: translateY(-2px); }
     .hamburger { display: none; font-size: 2.2rem; color: var(--blue); cursor: pointer; transition: var(--transition); }
     .hamburger:hover { transform: rotate(90deg); color: var(--gold); }
 
@@ -497,8 +499,8 @@
     .copyright span { color: var(--gold); transition: var(--transition); font-weight: 600; }
     .tagline-full { font-size: 1.2rem; color: var(--gold); margin-top: 0.3rem; font-weight: 500; margin-bottom: 0.8rem; }
 
-    @media (max-width: 900px) { .nav-menu { display: none; width: 100%; flex-direction: column; background: white; padding: 2rem; border-radius: 20px; margin-top: 1rem; box-shadow: 0 10px 20px rgba(0,0,0,0.1); gap: 1.5rem; } .nav-menu.active { display: flex; } .hamburger { display: block; } .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 2rem; } .hero h1 { font-size: 4rem; } }
-    @media (max-width: 768px) { .hero h1 { font-size: 3rem; } .section-title { font-size: 2.5rem; } .btn-wa { font-size: 1.5rem; } }
+    @media (max-width: 900px) { .online-exam-nav { margin-left: auto; margin-right: 1rem; padding: 0.65rem 0.9rem; font-size: 0.9rem; } .nav-menu { display: none; width: 100%; flex-direction: column; background: white; padding: 2rem; border-radius: 20px; margin-top: 1rem; box-shadow: 0 10px 20px rgba(0,0,0,0.1); gap: 1.5rem; } .nav-menu.active { display: flex; } .hamburger { display: block; } .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 2rem; } .hero h1 { font-size: 4rem; } }
+    @media (max-width: 768px) { .online-exam-nav { padding: 0.55rem 0.7rem; font-size: 0.82rem; } .hero h1 { font-size: 3rem; } .section-title { font-size: 2.5rem; } .btn-wa { font-size: 1.5rem; } }
     body, html { max-width: 100%; overflow-x: hidden; }
     img, iframe { max-width: 100%; height: auto; }
   </style>
@@ -509,6 +511,7 @@
       <div class="logo">Daffodils <span>High School</span></div>
       <b><span class="nav-tagline" style="color: black;">Play School | IIT Foundation | OLYMPIADS</span></b>
       <nav><ul class="nav-menu" id="navMenu"><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#why">Why Us</a></li><li><a href="#academics">Academics</a></li><li><a href="#facilities">Facilities</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#achievements">Achievements</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+      <a class="online-exam-nav" href="https://daffodils-high-school-ai-smart-exam.netlify.app/" target="_blank" rel="noopener noreferrer"><i class="fas fa-laptop"></i> Online Exam</a>
       <div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div>
     </div>
   </header>
